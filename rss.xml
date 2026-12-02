@@ -5,8 +5,24 @@
     <link>https://landing.exifnd.com/</link>
     <description>사진 설정·EXIF 궁금증에 바로 답하는 짧은 글 (ko/en/es/ja)</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://landing.exifnd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>영상 촬영 셔터스피드 1/50초를 맞추려면 ND 필터는 몇 단이 필요할까</title>
+      <link>https://landing.exifnd.com/ko/video-shutter-180-rule-nd-filter/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/video-shutter-180-rule-nd-filter/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+      <description>영상은 24fps에서 셔터 1/50초가 기본입니다. 맑은 낮 f/2.8이라면 약 6스톱, ND64가 필요합니다. 조리개별·fps별 ND 단수 계산표를 정리했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
+    <item>
+      <title>APS-C 35mm f/1.8 렌즈는 풀프레임으로 몇 mm f/몇에 해당할까</title>
+      <link>https://landing.exifnd.com/ko/aps-c-equivalent-focal-length-aperture/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/aps-c-equivalent-focal-length-aperture/</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+      <description>APS-C(1.5배) 35mm f/1.8은 풀프레임으로 약 52mm f/2.7과 같은 화각·배경 흐림입니다. 크롭 배수별 등가 초점거리와 조리개 환산표를 정리했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
     <item>
       <title>2400만 화소 사진은 몇 cm까지 인쇄할 수 있을까</title>
       <link>https://landing.exifnd.com/ko/print-size-by-megapixel/</link>

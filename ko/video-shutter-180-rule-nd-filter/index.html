@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>영상 셔터 1/50초 맞추려면 ND 몇 단 | 낮 f/2.8은 ND64 | ExifLens(엑시플)</title>
+<meta name="description" content="영상은 24fps에서 셔터 1/50초가 기본입니다. 맑은 낮 f/2.8이라면 약 6스톱, ND64가 필요합니다. 조리개별·fps별 ND 단수 계산표를 정리했습니다.">
+<link rel="canonical" href="https://landing.exifnd.com/ko/video-shutter-180-rule-nd-filter/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ExifLens(엑시플)">
+<meta property="og:title" content="영상 셔터 1/50초 맞추려면 ND 몇 단 | 낮 f/2.8은 ND64">
+<meta property="og:description" content="영상은 24fps에서 셔터 1/50초가 기본입니다. 맑은 낮 f/2.8이라면 약 6스톱, ND64가 필요합니다. 조리개별·fps별 ND 단수 계산표를 정리했습니다.">
+<meta property="og:url" content="https://landing.exifnd.com/ko/video-shutter-180-rule-nd-filter/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://landing.exifnd.com/assets/og/ko-video-shutter-180-rule-nd-filter.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://landing.exifnd.com/assets/og/ko-video-shutter-180-rule-nd-filter.jpg">
+<link rel="alternate" type="application/rss+xml" title="ExifLens Landing" href="https://landing.exifnd.com/rss.xml">
+<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t);}catch(e){}r.className+=' js';})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/icon.png" type="image/png" sizes="512x512"><link rel="apple-touch-icon" href="/assets/apple-icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=991cb1b3">
+<script>(function(){try{var u=new URL(location.href);if(u.searchParams.get('dev')==='lp-sohhnt6c8o'){document.cookie='dev_exclude=1;path=/;max-age=31536000;SameSite=Lax';u.searchParams.delete('dev');history.replaceState(null,'',u.pathname+u.search+u.hash);}}catch(e){}})();window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"],wait_for_update:500});
+gtag('js',new Date());
+if(['localhost','127.0.0.1','[::1]'].indexOf(location.hostname)===-1&&!/(?:^|; )dev_exclude=1(?:;|$)/.test(document.cookie)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-NV0DZ95ZEG';document.head.appendChild(s);gtag('config','G-NV0DZ95ZEG');}else{window['ga-disable-G-NV0DZ95ZEG']=true;}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "영상 촬영 셔터스피드 1/50초를 맞추려면 ND 필터는 몇 단이 필요할까", "description": "영상은 24fps에서 셔터 1/50초가 기본입니다. 맑은 낮 f/2.8이라면 약 6스톱, ND64가 필요합니다. 조리개별·fps별 ND 단수 계산표를 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Organization", "name": "ExifLens", "alternateName": "엑시플", "url": "https://exifnd.com"}, "publisher": {"@type": "Organization", "name": "ExifLens", "alternateName": "엑시플", "url": "https://exifnd.com"}, "mainEntityOfPage": "https://landing.exifnd.com/ko/video-shutter-180-rule-nd-filter/", "image": "https://landing.exifnd.com/assets/og/ko-video-shutter-180-rule-nd-filter.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "영상에서 셔터스피드를 1/50초보다 빠르게 해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "됩니다. 빠를수록 움직임이 또렷하고 끊기는 느낌이 늘어납니다. 스포츠나 액션처럼 선명함이 필요하면 프레임레이트의 4배 분의 1초(24fps라면 1/100초)를 쓰기도 하며, 그만큼 ND는 1스톱 줄어듭니다."}}, {"@type": "Question", "name": "ND64는 몇 스톱인가요?", "acceptedAnswer": {"@type": "Answer", "text": "6스톱입니다. ND 뒤의 숫자는 빛을 줄이는 배수이고, 64는 2를 6번 곱한 값입니다."}}, {"@type": "Question", "name": "조리개를 올리면(f/16) ND 없이 되지 않나요?", "acceptedAnswer": {"@type": "Answer", "text": "맑은 낮 1/50초에서는 f/16 부근이면 ND2 정도로 충분합니다. 다만 f/16 이상은 회절로 화질이 떨어질 수 있어, 배경 흐림이 필요하면 ND를 쓰고 조리개를 여는 쪽이 일반적입니다."}}]}]</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-in"><a class="nav-logo" href="https://exifnd.com/ko?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=header">Exif<span>Lens</span><em class="ko-name">엑시플</em></a><ul class="nav-links"><li><a href="https://exifnd.com/ko/tools?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=nav-tools">도구</a></li><li><a href="https://exifnd.com/ko/guides?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=nav-guides">가이드</a></li><li><a href="/">전체 글</a></li><li><a href="https://exifnd.com/ko/blog?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=nav-blog">블로그</a></li></ul><button class="theme-toggle" id="themeToggle" type="button" aria-label="화면 모드 전환" title="화면 모드 전환"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div></nav>
+<main class="wrap page">
+<article>
+<h1>영상 촬영 셔터스피드 1/50초를 맞추려면 ND 필터는 몇 단이 필요할까</h1>
+<p class="meta">업데이트: 2026-12-01</p>
+
+<div class="answer"><strong>한 줄 답</strong><p><strong>영상 셔터스피드는 &lsquo;프레임레이트의 2배 분의 1초&rsquo;로 맞추는 것이 기본입니다(24fps는 1/50초, 30fps는 1/60초).</strong> 맑은 낮 ISO 100, f/2.8에서 1/50초를 쓰려면 약 6스톱, 즉 ND64가 필요합니다. 아래에서 계산 순서와 조리개별·fps별 표로 확인합니다.</p></div>
+<div class="keyfacts n3"><div class="kf"><small>영상 셔터 규칙</small><b>1 ÷ (2×fps)</b></div><div class="kf"><small>24fps</small><b>1/50초</b></div><div class="kf"><small>낮 f/2.8·1/50초</small><b>ND64(6스톱)</b></div></div><figure class="fig"><svg viewBox="0 0 600 240" role="img" aria-label="24fps 1/50초에서 조리개별 필요한 ND"><text x="6" y="36" class="ft">f/16</text><rect x="110" y="14" width="14" height="30" rx="6" class="fb"/><text x="134" y="36" class="ft">ND2</text><text x="6" y="82" class="ft">f/8</text><rect x="110" y="60" width="138" height="30" rx="6" class="fb"/><text x="258" y="82" class="ft">ND8</text><text x="6" y="128" class="ft">f/5.6</text><rect x="110" y="106" width="200" height="30" rx="6" class="fb"/><text x="320" y="128" class="ft">ND16</text><text x="6" y="174" class="ft">f/4</text><rect x="110" y="152" width="262" height="30" rx="6" class="fb"/><text x="382" y="174" class="ft">ND32</text><text x="6" y="220" class="ft">f/2.8</text><rect x="110" y="198" width="324" height="30" rx="6" class="fb fa"/><text x="444" y="220" class="ft">ND64</text></svg><figcaption>24fps(1/50초), ISO 100, 맑은 낮 기준으로 조리개를 열수록 필요한 ND 단수가 늘어나는 모습입니다. 막대가 길수록 더 진한 ND가 필요합니다.</figcaption></figure>
+<aside class="cta cta-top"><p class="cta-title">내 촬영 조건으로 바로 계산해 보세요</p><p>셔터스피드·조리개·ISO를 스톱 단위로 바꿔 가며 노출 변화를 확인하는 무료 도구입니다.</p><p class="cta-btns"><a class="btn" href="https://exifnd.com/ko/tools/exposure-stops-calculator?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=top-1">노출 스톱 계산기 열기 →</a> <a class="btn ghost" href="https://exifnd.com/ko/guides/exposure-calculator-nd-filter-long-exposure?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=top-2">ND 필터 노출 계산 가이드 →</a> </p></aside>
+
+<h2>먼저 계산해 보기: 맑은 낮, 24fps, f/2.8</h2>
+<p>기준은 맑은 날의 &lsquo;Sunny 16&rsquo; 노출인 <strong>ISO 100, f/16, 1/100초</strong>입니다. 여기서 목표 설정까지 빛이 얼마나 더 들어오는지 스톱으로 세면 필요한 ND 단수가 나옵니다.</p>
+<ul>
+<li><strong>조리개:</strong> f/16에서 f/2.8로 열면 f/16 &rarr; 11 &rarr; 8 &rarr; 5.6 &rarr; 4 &rarr; 2.8, 즉 5스톱 더 밝아집니다.</li>
+<li><strong>셔터:</strong> 1/100초에서 1/50초로 느려지면 1스톱 더 밝아집니다.</li>
+<li><strong>합계:</strong> 5 + 1 = 6스톱입니다. 2<sup>6</sup> = 64이므로 ND64가 필요합니다.</li>
+</ul>
+<p>ND 필터는 숫자가 곧 &lsquo;빛을 줄이는 배수&rsquo;입니다. ND64는 빛을 1/64로 줄이는 필터입니다.</p>
+
+<h2>영상 셔터스피드는 어떻게 정하나요</h2>
+<p>영화 촬영의 &lsquo;180도 셔터&rsquo; 규칙을 따라 <strong>셔터 시간 = 1 &divide; (2 &times; 프레임레이트)</strong>로 정하면 움직임의 흐림이 자연스럽게 보입니다.</p>
+<div class="tablewrap"><table><thead><tr><th>프레임레이트</th><th>계산값</th><th>실제로 쓰는 셔터</th></tr></thead><tbody>
+<tr><td>24fps</td><td>1/48초</td><td>1/50초</td></tr>
+<tr><td>25fps</td><td>1/50초</td><td>1/50초</td></tr>
+<tr><td>30fps</td><td>1/60초</td><td>1/60초</td></tr>
+<tr><td>60fps</td><td>1/120초</td><td>1/120초</td></tr>
+<tr><td>120fps</td><td>1/240초</td><td>1/240초</td></tr>
+</tbody></table></div>
+<p>24fps의 1/48초는 카메라 눈금에 없어서 가장 가까운 1/50초를 씁니다. 두 값의 차이는 노출로 0.1스톱도 되지 않아 무시해도 됩니다.</p>
+
+<h2>표 1. 24fps(1/50초), ISO 100일 때 조리개별 ND 단수</h2>
+<div class="tablewrap"><table><thead><tr><th>조리개</th><th>필요한 스톱</th><th>가까운 ND</th></tr></thead><tbody>
+<tr><td>f/16</td><td>1스톱</td><td>ND2</td></tr>
+<tr><td>f/11</td><td>약 2스톱</td><td>ND4</td></tr>
+<tr><td>f/8</td><td>3스톱</td><td>ND8</td></tr>
+<tr><td>f/5.6</td><td>약 4스톱</td><td>ND16</td></tr>
+<tr><td>f/4</td><td>5스톱</td><td>ND32</td></tr>
+<tr><td>f/2.8</td><td>약 6스톱</td><td>ND64</td></tr>
+<tr><td>f/1.8</td><td>약 7.3스톱</td><td>ND128 근처</td></tr>
+</tbody></table></div>
+<p>조리개를 열수록 필요한 ND가 커집니다. 배경을 흐리게 하려고 f/1.8로 연 낮 촬영은 7스톱이 넘어서, ND128을 써도 조금 밝게 나올 수 있습니다.</p>
+
+<h2>표 2. f/4에서 프레임레이트별 필요한 ND</h2>
+<div class="tablewrap"><table><thead><tr><th>프레임레이트</th><th>셔터</th><th>필요한 스톱</th></tr></thead><tbody>
+<tr><td>24fps</td><td>1/50초</td><td>5스톱 (ND32)</td></tr>
+<tr><td>30fps</td><td>1/60초</td><td>약 4.7스톱</td></tr>
+<tr><td>60fps</td><td>1/120초</td><td>약 3.7스톱</td></tr>
+<tr><td>120fps</td><td>1/240초</td><td>약 2.7스톱</td></tr>
+</tbody></table></div>
+<p>같은 f/4라도 프레임레이트가 높아 셔터가 빨라지면 ND가 덜 필요합니다. 30fps는 ND32를 쓰면 약 0.3스톱 어둡게, 60fps는 ND16을 쓰면 역시 약 0.3스톱 어둡게 나옵니다. 이 정도는 ISO나 조리개를 한 칸 안쪽에서 미세 조정하면 됩니다.</p>
+
+<h2>표 3. ND 표기 환산</h2>
+<div class="tablewrap"><table><thead><tr><th>스톱</th><th>ND 배수 표기</th><th>농도 표기</th></tr></thead><tbody>
+<tr><td>1스톱</td><td>ND2</td><td>0.3</td></tr>
+<tr><td>2스톱</td><td>ND4</td><td>0.6</td></tr>
+<tr><td>3스톱</td><td>ND8</td><td>0.9</td></tr>
+<tr><td>4스톱</td><td>ND16</td><td>1.2</td></tr>
+<tr><td>5스톱</td><td>ND32</td><td>1.5</td></tr>
+<tr><td>6스톱</td><td>ND64</td><td>1.8</td></tr>
+<tr><td>10스톱</td><td>ND1000(약)</td><td>3.0</td></tr>
+</tbody></table></div>
+<p>제품에 &lsquo;0.9&rsquo;, &lsquo;1.8&rsquo;처럼 농도로 적혀 있으면 이 표로 스톱을 읽으면 됩니다.</p>
+
+<h2>이 계산이 달라지는 경우</h2>
+<ul>
+<li><strong>구름이 낀 날:</strong> 엷은 구름은 1스톱, 흐린 날은 2스톱 정도 빛이 줄어듭니다. 맑은 날 계산값에서 ND를 그만큼 줄이세요. f/2.8, 24fps라면 맑은 날 6스톱이 흐린 날 약 4스톱(ND16)이 됩니다.</li>
+<li><strong>ISO가 100이 아닐 때:</strong> 영상 모드의 기본 ISO가 400이나 800인 카메라가 많습니다. ISO가 한 배 오를 때마다 1스톱씩 ND를 더해야 합니다. ISO 800이면 +3스톱이므로 f/2.8, 24fps에서 약 9스톱이 됩니다.</li>
+<li><strong>그늘·실내 창가:</strong> 맑은 날 계산이 맞지 않습니다. 노출계를 보면서 ND를 한 단계씩 바꿔 맞추세요.</li>
+</ul>
+<p>표의 값은 Sunny 16 기준 계산이라 실제 노출계와 반 스톱 안팎으로 어긋날 수 있습니다. 시작값으로 쓰고 화면의 밝기를 보며 ISO나 조리개로 마무리하세요.</p>
+
+<h2>자주 묻는 질문</h2>
+<details><summary>영상에서 셔터스피드를 1/50초보다 빠르게 해도 되나요?</summary><div><p>됩니다. 빠를수록 움직임이 또렷하고 끊기는 느낌이 늘어납니다. 스포츠나 액션처럼 선명함이 필요하면 프레임레이트의 4배 분의 1초(24fps라면 1/100초)를 쓰기도 하며, 그만큼 ND는 1스톱 줄어듭니다.</p></div></details>
+<details><summary>ND64는 몇 스톱인가요?</summary><div><p>6스톱입니다. ND 뒤의 숫자는 빛을 줄이는 배수이고, 64는 2를 6번 곱한 값입니다.</p></div></details>
+<details><summary>조리개를 올리면(f/16) ND 없이 되지 않나요?</summary><div><p>맑은 낮 1/50초에서는 f/16 부근이면 ND2 정도로 충분합니다. 다만 f/16 이상은 회절로 화질이 떨어질 수 있어, 배경 흐림이 필요하면 ND를 쓰고 조리개를 여는 쪽이 일반적입니다.</p></div></details>
+
+<aside class="cta cta-bottom"><p class="cta-title">내 촬영 조건으로 바로 계산해 보세요</p><p>셔터스피드·조리개·ISO를 스톱 단위로 바꿔 가며 노출 변화를 확인하는 무료 도구입니다.</p><p class="cta-btns"><a class="btn" href="https://exifnd.com/ko/tools/exposure-stops-calculator?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=bottom-1">노출 스톱 계산기 열기 →</a> <a class="btn ghost" href="https://exifnd.com/ko/guides/exposure-calculator-nd-filter-long-exposure?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=bottom-2">ND 필터 노출 계산 가이드 →</a> </p></aside>
+<h2>함께 보면 좋은 글</h2>
+<div class="rel-grid"><a class="rel-card" href="/ko/28mm-f8-landscape-focus-distance/"><strong>28mm 렌즈로 f/8 풍경 촬영할 때 초점은 몇 m에 맞춰야 할까</strong><span>풀프레임 28mm 렌즈를 f/8로 풍경 촬영할 때는 약 3.3m에 초점을 맞추면 약 1.65m부터 무한대까지 선명합…</span></a><a class="rel-card" href="/ko/aps-c-equivalent-focal-length-aperture/"><strong>APS-C 35mm f/1.8 렌즈는 풀프레임으로 몇 mm f/몇에 해당할까</strong><span>APS-C(1.5배) 35mm f/1.8은 풀프레임으로 약 52mm f/2.7과 같은 화각·배경 흐림입니다. 크롭…</span></a><a class="rel-card" href="/ko/crop-body-diffraction-f-number/"><strong>2400만 화소 크롭바디는 f/몇부터 회절로 흐려질까</strong><span>2400만 화소 APS-C는 이론상 약 f/5.8부터 회절이 영향을 주고 f/8.8부터 뚜렷합니다. 풀프레임·450…</span></a><a class="rel-card" href="/ko/depth-of-field/"><strong>피사계 심도란? 선명한 범위를 조절하는 법</strong><span>피사계 심도는 사진에서 선명하게 보이는 범위입니다. 조리개, 피사체 거리, 초점거리로 정해지며, 인물과 풍경 예시로…</span></a><a class="rel-card" href="/ko/flash-guide-number/"><strong>플래시 가이드넘버 계산법: 거리와 조리개값 구하기</strong><span>가이드넘버 = 조리개값 × 거리. 플래시 사양표의 GN을 현장에서 쓰는 조리개값과 거리로 바꾸는 계산과 ISO·출력…</span></a><a class="rel-card" href="/ko/image-stabilization-safe-shutter/"><strong>손떨림 보정을 켜면 안전 셔터스피드가 몇 단 늘어날까</strong><span>손떨림 보정은 1스톱마다 안전 셔터 시간을 2배로 늘립니다. 풀프레임 50mm는 1/50초가 3스톱이면 약 1/6초…</span></a><a class="rel-card" href="/ko/iso-shutter-speed-conversion/"><strong>ISO를 올리면 셔터스피드를 몇 배 빠르게 쓸 수 있을까</strong><span>ISO를 한 단계(2배) 올리면 같은 밝기에서 셔터를 2배 빠르게 쓸 수 있습니다. ISO 100의 1/30초를 1…</span></a><a class="rel-card" href="/ko/nd-filter-shutter-conversion/"><strong>ND1000 쓰면 1/125초가 몇 초가 될까: ND 단수별 환산표</strong><span>ND8·ND64·ND1000을 끼우면 셔터스피드가 몇 초로 바뀌는지 1/125초·1/30초·1/8초 기준 환산표와…</span></a><a class="rel-card" href="/ko/print-size-by-megapixel/"><strong>2400만 화소 사진은 몇 cm까지 인쇄할 수 있을까</strong><span>6000x4000(2400만 화소) 사진은 300dpi로 약 50.8x33.9cm, 200dpi로 약 76.2x50…</span></a><a class="rel-card" href="/ko/remove-exif-gps/"><strong>사진 위치정보(GPS) 지우는 법: 올리기 전에 EXIF 삭제</strong><span>사진에는 촬영 위치와 시각이 숨어 있습니다. 중고거래·블로그에 올리기 전에 GPS만 지우는 법과 EXIF 전체를 지…</span></a><a class="rel-card" href="/ko/shutter-count-check/"><strong>셔터카운트 확인하는 법: 사진 파일 하나면 됩니다</strong><span>셔터카운트는 카메라 메뉴보다 사진 원본 파일에서 확인합니다. 중고 카메라 사기 전, 파일 하나로 셔터 횟수를 읽는…</span></a><a class="rel-card" href="/ko/srgb-vs-adobe-rgb/"><strong>sRGB vs Adobe RGB: 어떤 색 공간을 써야 할까?</strong><span>화면과 웹에 올릴 사진은 sRGB, 인쇄와 와이드 색역 환경에서는 Adobe RGB가 의미 있습니다. 두 색 공간의…</span></a><a class="rel-card" href="/ko/wide-vs-telephoto/"><strong>광각과 망원의 차이: 화각과 활용 기준</strong><span>광각은 넓은 범위를, 망원은 먼 피사체를 크게 담습니다. 초점거리별 화각 기준과 풍경·인물·스포츠에서의 활용법을 수…</span></a><a class="rel-card rel-main" href="https://exifnd.com/ko/guides/choosing-the-right-nd-filter?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=related"><em>exifnd.com</em><strong>ND 필터 종류와 고르는 법</strong></a></div>
+</article>
+</main>
+<footer><div class="wrap"><p>ExifLens(엑시플)는 사진 EXIF 확인과 촬영 계산 도구를 무료로 제공합니다.</p><p><a href="https://exifnd.com/ko?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=video-shutter-180-rule-nd-filter&amp;utm_content=footer">ExifLens(엑시플) 홈</a> · <a href="/ko/about/">소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보 처리방침</a> · <a href="/">전체 글 보기</a></p><p class="vc" id="vc"></p></div></footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement,t=r.getAttribute('data-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}var n=t==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script><script>(function(){try{var e=document.getElementById('vc');if(!e)return;var h=location.hostname,dev=h==='localhost'||h==='127.0.0.1'||/(?:^|; )dev_exclude=1(?:;|$)/.test(document.cookie);fetch('https://exiflens-counter.skysmoga.workers.dev/count'+(dev?'?dev=1':'')).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||typeof d.daily!=='number')return;var t='Today '+d.daily.toLocaleString()+' · Total '+d.total.toLocaleString();if(typeof d.botDaily==='number'){t+=' (Bots today '+d.botDaily.toLocaleString()+' · Total '+d.botTotal.toLocaleString()+')';}e.textContent=t;}).catch(function(){});}catch(x){}})();</script>
+<script>(function(){var D={"alt": {"ko": "이 글은 한국어로도 읽을 수 있습니다.", "en": "This article is also available in English.", "es": "Este artículo también está disponible en español.", "ja": "この記事は日本語でも読めます。"}, "link": {"ko": "한국어로 보기 →", "en": "Read in English →", "es": "Leer en español →", "ja": "日本語で読む →"}, "only": {"ko": "이 글은 {L}로만 제공됩니다.", "en": "This article is only available in {L}.", "es": "Este artículo solo está disponible en {L}.", "ja": "この記事は{L}のみで提供されています。"}, "name": {"ko": {"ko": "한국어", "en": "영어", "es": "스페인어", "ja": "일본어"}, "en": {"ko": "Korean", "en": "English", "es": "Spanish", "ja": "Japanese"}, "es": {"ko": "coreano", "en": "inglés", "es": "español", "ja": "japonés"}, "ja": {"ko": "韓国語", "en": "英語", "es": "スペイン語", "ja": "日本語"}}, "hub": {"ko": "전체 글 보기", "en": "All articles", "es": "Todos los artículos", "ja": "記事一覧"}},P="ko",A={},L=['ko','en','es','ja'],s=null;try{s=localStorage.getItem('lh_lang');}catch(e){}var v=L.indexOf(s)>-1?s:(function(){var n=String((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);return L.indexOf(n)>-1?n:'en';})();if(v===P)return;var m=document.querySelector('main');if(!m)return;var d=document.createElement('div');d.className='lang-banner';d.setAttribute('role','note');var h;if(A[v]){h=D.alt[v]+' <a href="'+A[v]+'" hreflang="'+v+'">'+D.link[v]+'</a>';}else{h=D.only[v].replace('{L}',D.name[v][P])+' <a href="/">'+D.hub[v]+'</a>';}d.innerHTML=h;m.insertBefore(d,m.firstChild);})();</script>
+</body>
+</html>
