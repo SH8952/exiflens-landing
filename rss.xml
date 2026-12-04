@@ -5,8 +5,24 @@
     <link>https://landing.exifnd.com/</link>
     <description>사진 설정·EXIF 궁금증에 바로 답하는 짧은 글 (ko/en/es/ja)</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://landing.exifnd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>매크로 렌즈 1:1 배율이면 가로 몇 mm 피사체까지 가득 찰까</title>
+      <link>https://landing.exifnd.com/ko/macro-magnification-subject-size-by-sensor/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/macro-magnification-subject-size-by-sensor/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <description>매크로 1:1 배율은 풀프레임 기준 가로 36mm, APS-C는 약 23.5mm까지 담깁니다. 센서별 촬영 영역표와 피사체 크기로 필요한 배율 구하는 법입니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
+    <item>
+      <title>조리개를 f/1.8에서 f/4로 조이면 셔터스피드를 얼마로 바꿔야 같은 밝기일까</title>
+      <link>https://landing.exifnd.com/ko/aperture-shutter-speed-equivalent-exposure/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/aperture-shutter-speed-equivalent-exposure/</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <description>f/1.8에서 f/4로 조이면 약 2.3스톱, 셔터는 약 4.9배 느린 1/200초가 같은 밝기입니다. 조리개를 바꿀 때 셔터스피드 환산표와 계산 예시입니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
     <item>
       <title>영상 촬영 셔터스피드 1/50초를 맞추려면 ND 필터는 몇 단이 필요할까</title>
       <link>https://landing.exifnd.com/ko/video-shutter-180-rule-nd-filter/</link>
