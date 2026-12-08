@@ -5,8 +5,24 @@
     <link>https://landing.exifnd.com/</link>
     <description>사진 설정·EXIF 궁금증에 바로 답하는 짧은 글 (ko/en/es/ja)</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://landing.exifnd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>120fps로 5초 찍으면 24fps 타임라인에서 몇 초짜리 슬로모션이 될까</title>
+      <link>https://landing.exifnd.com/ko/slow-motion-fps-playback-length/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/slow-motion-fps-playback-length/</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+      <description>슬로모션 재생 시간은 촬영 시간에 촬영 fps를 타임라인 fps로 나눈 값을 곱해 구합니다. 120fps 5초 촬영은 24fps에서 25초이며, 60·240fps 표와 셔터스피드·용량도 정리했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
+    <item>
+      <title>접사링 20mm를 50mm 렌즈에 끼우면 배율이 얼마나 늘어날까</title>
+      <link>https://landing.exifnd.com/ko/extension-tube-magnification/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/extension-tube-magnification/</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+      <description>접사링이 더해 주는 배율은 접사링 길이를 렌즈 초점거리로 나눈 값입니다. 50mm 렌즈에 20mm 접사링이면 약 0.4배가 더해지고 노출은 얼마나 줄어드는지 계산했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
     <item>
       <title>매크로 렌즈 1:1 배율이면 가로 몇 mm 피사체까지 가득 찰까</title>
       <link>https://landing.exifnd.com/ko/macro-magnification-subject-size-by-sensor/</link>
