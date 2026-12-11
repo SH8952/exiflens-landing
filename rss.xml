@@ -5,8 +5,24 @@
     <link>https://landing.exifnd.com/</link>
     <description>사진 설정·EXIF 궁금증에 바로 답하는 짧은 글 (ko/en/es/ja)</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://landing.exifnd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>파노라마 스티칭, 겹침 30%로 180도를 찍으려면 몇 컷이 필요할까</title>
+      <link>https://landing.exifnd.com/ko/panorama-stitching-shots-overlap/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/panorama-stitching-shots-overlap/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <description>35mm 렌즈를 세로로 들고 겹침 30%로 180도를 찍으면 7컷입니다. 화각 공식으로 회전각과 컷 수를 구하는 과정과 24·35·50mm 비교표를 정리했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
+    <item>
+      <title>과초점거리 표: 초점거리와 조리개별로 어디에 초점을 맞출까</title>
+      <link>https://landing.exifnd.com/ko/hyperfocal-distance-table-by-focal-length/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/hyperfocal-distance-table-by-focal-length/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+      <description>초점거리 24·35·50·85mm와 조리개 f/2.8~f/16에서 과초점거리를 한 장의 표로 정리했습니다. 풀프레임과 APS-C를 나눠 계산했고, 가까운 쪽 선명 한계는 그 절반입니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
     <item>
       <title>120fps로 5초 찍으면 24fps 타임라인에서 몇 초짜리 슬로모션이 될까</title>
       <link>https://landing.exifnd.com/ko/slow-motion-fps-playback-length/</link>

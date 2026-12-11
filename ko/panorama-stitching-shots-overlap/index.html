@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>파노라마 스티칭 몇 컷 찍어야 할까 | 겹침 30%로 180° 촬영하는 계산 | ExifLens(엑시플)</title>
+<meta name="description" content="35mm 렌즈를 세로로 들고 겹침 30%로 180도를 찍으면 7컷입니다. 화각 공식으로 회전각과 컷 수를 구하는 과정과 24·35·50mm 비교표를 정리했습니다.">
+<link rel="canonical" href="https://landing.exifnd.com/ko/panorama-stitching-shots-overlap/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ExifLens(엑시플)">
+<meta property="og:title" content="파노라마 스티칭 몇 컷 찍어야 할까 | 겹침 30%로 180° 촬영하는 계산">
+<meta property="og:description" content="35mm 렌즈를 세로로 들고 겹침 30%로 180도를 찍으면 7컷입니다. 화각 공식으로 회전각과 컷 수를 구하는 과정과 24·35·50mm 비교표를 정리했습니다.">
+<meta property="og:url" content="https://landing.exifnd.com/ko/panorama-stitching-shots-overlap/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://landing.exifnd.com/assets/og/ko-panorama-stitching-shots-overlap.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://landing.exifnd.com/assets/og/ko-panorama-stitching-shots-overlap.jpg">
+<link rel="alternate" type="application/rss+xml" title="ExifLens Landing" href="https://landing.exifnd.com/rss.xml">
+<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t);}catch(e){}r.className+=' js';})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/icon.png" type="image/png" sizes="512x512"><link rel="apple-touch-icon" href="/assets/apple-icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=991cb1b3">
+<script>(function(){try{var u=new URL(location.href);if(u.searchParams.get('dev')==='lp-sohhnt6c8o'){document.cookie='dev_exclude=1;path=/;max-age=31536000;SameSite=Lax';u.searchParams.delete('dev');history.replaceState(null,'',u.pathname+u.search+u.hash);}}catch(e){}})();window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"],wait_for_update:500});
+gtag('js',new Date());
+if(['localhost','127.0.0.1','[::1]'].indexOf(location.hostname)===-1&&!/(?:^|; )dev_exclude=1(?:;|$)/.test(document.cookie)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-NV0DZ95ZEG';document.head.appendChild(s);gtag('config','G-NV0DZ95ZEG');}else{window['ga-disable-G-NV0DZ95ZEG']=true;}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "파노라마 스티칭, 겹침 30%로 180도를 찍으려면 몇 컷이 필요할까", "description": "35mm 렌즈를 세로로 들고 겹침 30%로 180도를 찍으면 7컷입니다. 화각 공식으로 회전각과 컷 수를 구하는 과정과 24·35·50mm 비교표를 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "ExifLens", "alternateName": "엑시플", "url": "https://exifnd.com"}, "publisher": {"@type": "Organization", "name": "ExifLens", "alternateName": "엑시플", "url": "https://exifnd.com"}, "mainEntityOfPage": "https://landing.exifnd.com/ko/panorama-stitching-shots-overlap/", "image": "https://landing.exifnd.com/assets/og/ko-panorama-stitching-shots-overlap.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "크롭바디에서도 같은 계산을 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "센서 변 길이만 바꾸면 됩니다. APS-C는 긴 변이 캐논 22.3mm, 그 외 약 23.5mm이고 짧은 변이 각각 14.9mm, 약 15.6mm입니다. 카메라를 세로로 들면 짧은 변이, 가로로 들면 긴 변이 가로 방향이 되므로 공식의 센서 변 자리에 해당 값을 넣으세요."}}, {"@type": "Question", "name": "스마트폰 파노라마 모드와 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "스마트폰은 연속으로 이어 찍으며 자동으로 합성하지만 노출·초점이 자동이라 밝기 차이가 남기도 합니다. 직접 여러 컷을 찍는 방식은 컷 수와 겹침, 노출을 스스로 정하고 화질을 높일 수 있습니다."}}, {"@type": "Question", "name": "겹침 30%는 꼭 지켜야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "정해진 규칙은 아니고 합성 프로그램이 안정적으로 이어 붙이기 좋은 흔한 기준입니다. 특징이 뚜렷한 장면이라면 20~25%도 가능하고, 하늘이나 물처럼 단조로우면 더 늘리는 것이 좋습니다."}}]}]</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-in"><a class="nav-logo" href="https://exifnd.com/ko?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=header">Exif<span>Lens</span><em class="ko-name">엑시플</em></a><ul class="nav-links"><li><a href="https://exifnd.com/ko/tools?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=nav-tools">도구</a></li><li><a href="https://exifnd.com/ko/guides?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=nav-guides">가이드</a></li><li><a href="/">전체 글</a></li><li><a href="https://exifnd.com/ko/blog?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=nav-blog">블로그</a></li></ul><button class="theme-toggle" id="themeToggle" type="button" aria-label="화면 모드 전환" title="화면 모드 전환"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div></nav>
+<main class="wrap page">
+<article>
+<h1>파노라마 스티칭, 겹침 30%로 180도를 찍으려면 몇 컷이 필요할까</h1>
+<p class="meta">업데이트: 2026-12-11</p>
+
+<div class="answer"><strong>한 줄 답</strong><p><strong>풀프레임 35mm 렌즈를 세로로 들고 겹침 30%로 180도를 찍으면 7컷입니다.</strong> 한 컷의 가로 화각이 약 37.8도이고, 컷마다 약 26.5도씩 돌리면 됩니다.</p></div>
+<div class="keyfacts n3"><div class="kf"><small>35mm 세로 화각</small><b>약 37.8도</b></div><div class="kf"><small>겹침 30% 회전각</small><b>약 26.5도</b></div><div class="kf"><small>180도 촬영</small><b>7컷</b></div></div><figure class="fig"><svg viewBox="0 0 600 220" role="img" aria-label="35mm 세로 촬영 180도 파노라마 컷 수와 겹침 비교"><text x="6" y="36" class="ft">겹침 20%</text><rect x="150" y="14" width="180" height="30" rx="6" class="fb"/><text x="340" y="36" class="ft">6컷</text><text x="6" y="92" class="ft">겹침 30%</text><rect x="150" y="70" width="210" height="30" rx="6" class="fb fa"/><text x="370" y="92" class="ft">7컷</text><text x="6" y="148" class="ft">겹침 50%</text><rect x="150" y="126" width="270" height="30" rx="6" class="fb"/><text x="430" y="148" class="ft">9컷</text></svg><figcaption>35mm 렌즈를 세로로 들고 180도를 찍을 때의 컷 수입니다. 겹침이 클수록 컷이 늘어납니다.</figcaption></figure>
+<aside class="cta cta-top"><p class="cta-title">내 렌즈의 화각은 도구로 바로 확인</p><p>센서 크기와 초점거리를 넣으면 가로·세로 화각이 나오는 무료 도구입니다. 회전각 계산의 출발점이 됩니다.</p><p class="cta-btns"><a class="btn" href="https://exifnd.com/ko/tools/camera-fov-calculator?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=top-1">화각 계산기 열기 →</a> <a class="btn ghost" href="https://exifnd.com/ko/guides/sensor-size-and-crop-factor-explained?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=top-2">센서 크기와 크롭 팩터 →</a> </p></aside>
+
+<p>해 질 녘 능선을 좌우로 쭉 이어 찍는다고 해 봅시다. 렌즈는 35mm, 카메라는 세로로 듭니다. 이때 궁금한 것은 두 가지입니다. 한 컷을 얼마나 돌려야 하는지, 전부 몇 컷을 찍어야 빈틈이 없는지입니다. 아래 순서대로 숫자를 넣으면 현장에서 계산기를 꺼내지 않고도 답이 나옵니다.</p>
+
+<h2>1단계: 한 컷의 가로 화각</h2>
+<p>세로로 들면 센서의 짧은 변(24mm)이 가로 방향이 됩니다.</p>
+<p><code>화각 = 2 &times; atan( 센서 변 &divide; (2 &times; 초점거리) )</code></p>
+<p>35mm 렌즈라면 2 &times; atan(24 &divide; 70) = 약 37.8도입니다. 가로로 들었을 때(36mm 변)는 54.4도가 됩니다.</p>
+
+<h2>2단계: 겹침을 빼고 한 번에 돌릴 각도</h2>
+<p>이웃한 컷이 30% 겹치게 하려면 화각의 70%만큼만 움직입니다. 37.8 &times; 0.7 = 약 26.5도입니다. 카메라를 한 컷마다 26~27도 돌리는 셈입니다.</p>
+
+<h2>3단계: 컷 수</h2>
+<p>첫 컷이 이미 화각만큼을 덮고 있으므로 나머지 각도를 회전각으로 나눕니다.</p>
+<p><code>컷 수 = 올림( (전체 각도 &minus; 화각) &divide; 회전각 ) + 1</code></p>
+<p>(180 &minus; 37.8) &divide; 26.5 = 5.37이므로 올림하면 6, 첫 컷을 더해 7컷입니다. 확인해 보면 37.8 + 26.5 &times; 6 = 약 196.8도로 180도를 넘고, 6컷이라면 37.8 + 26.5 &times; 5 = 약 170.3도로 모자랍니다.</p>
+
+<h2>렌즈와 들고 찍는 방향에 따른 컷 수 (겹침 30%)</h2>
+<div class="tablewrap"><table><thead><tr><th>렌즈</th><th>방향</th><th>가로 화각</th><th>한 번에 돌릴 각</th><th>120도</th><th>180도</th></tr></thead><tbody>
+<tr><td>24mm</td><td>세로</td><td>53.1도</td><td>37.2도</td><td>3컷</td><td>5컷</td></tr>
+<tr><td>24mm</td><td>가로</td><td>73.7도</td><td>51.6도</td><td>2컷</td><td>4컷</td></tr>
+<tr><td>35mm</td><td>세로</td><td>37.8도</td><td>26.5도</td><td>5컷</td><td>7컷</td></tr>
+<tr><td>35mm</td><td>가로</td><td>54.4도</td><td>38.1도</td><td>3컷</td><td>5컷</td></tr>
+<tr><td>50mm</td><td>세로</td><td>27.0도</td><td>18.9도</td><td>6컷</td><td>10컷</td></tr>
+<tr><td>50mm</td><td>가로</td><td>39.6도</td><td>27.7도</td><td>4컷</td><td>7컷</td></tr>
+</tbody></table></div>
+<p>풀프레임 기준입니다. 렌즈가 길어질수록, 그리고 카메라를 세로로 들수록 컷 수가 급격히 늘어납니다. 같은 180도라도 24mm 가로는 4컷이면 끝나지만 50mm 세로는 10컷이 필요합니다. 세로로 들면 위아래 여유가 생겨 나중에 자르기 편하다는 장점이 있으니, 컷 수와 맞바꾸는 셈입니다.</p>
+
+<h2>겹침을 바꾸면 (35mm 세로, 180도)</h2>
+<div class="tablewrap"><table><thead><tr><th>겹침</th><th>한 번에 돌릴 각</th><th>컷 수</th></tr></thead><tbody>
+<tr><td>20%</td><td>30.3도</td><td>6컷</td></tr>
+<tr><td>30%</td><td>26.5도</td><td>7컷</td></tr>
+<tr><td>50%</td><td>18.9도</td><td>9컷</td></tr>
+</tbody></table></div>
+<p>겹침을 늘리면 컷이 늘어나지만 합성 프로그램이 이어 붙일 기준점을 더 많이 찾을 수 있습니다. 광각이어서 가장자리가 늘어나 보이거나 하늘처럼 특징이 적은 장면이라면 30%보다 넉넉히 잡는 편이 안전합니다.</p>
+
+<h2>찍을 때 신경 쓸 것</h2>
+<p>노출, 초점, 화이트밸런스를 수동으로 고정해야 컷마다 밝기가 달라지지 않습니다. 가까운 물체가 화면에 있으면 카메라를 제자리에서 돌리는 것만으로는 위치가 어긋나 보이는 시차가 생기므로, 가능하면 렌즈 앞쪽 중심(입사동공 부근)을 축으로 돌리거나 전경이 멀리 있는 장면을 고르세요. 삼각대에 수평이 맞지 않으면 합성 결과가 물결처럼 굽어 보입니다. 마지막으로 합성 후 가장자리가 잘려 나가므로, 구도에서 위아래에 조금 여유를 남기면 편합니다.</p>
+
+<h2>자주 묻는 질문</h2>
+<details><summary>크롭바디에서도 같은 계산을 쓰나요?</summary><div><p>센서 변 길이만 바꾸면 됩니다. APS-C는 긴 변이 캐논 22.3mm, 그 외 약 23.5mm이고 짧은 변이 각각 14.9mm, 약 15.6mm입니다. 카메라를 세로로 들면 짧은 변이, 가로로 들면 긴 변이 가로 방향이 되므로 공식의 센서 변 자리에 해당 값을 넣으세요.</p></div></details>
+<details><summary>스마트폰 파노라마 모드와 어떻게 다른가요?</summary><div><p>스마트폰은 연속으로 이어 찍으며 자동으로 합성하지만 노출·초점이 자동이라 밝기 차이가 남기도 합니다. 직접 여러 컷을 찍는 방식은 컷 수와 겹침, 노출을 스스로 정하고 화질을 높일 수 있습니다.</p></div></details>
+<details><summary>겹침 30%는 꼭 지켜야 하나요?</summary><div><p>정해진 규칙은 아니고 합성 프로그램이 안정적으로 이어 붙이기 좋은 흔한 기준입니다. 특징이 뚜렷한 장면이라면 20~25%도 가능하고, 하늘이나 물처럼 단조로우면 더 늘리는 것이 좋습니다.</p></div></details>
+
+<aside class="cta cta-bottom"><p class="cta-title">내 렌즈의 화각은 도구로 바로 확인</p><p>센서 크기와 초점거리를 넣으면 가로·세로 화각이 나오는 무료 도구입니다. 회전각 계산의 출발점이 됩니다.</p><p class="cta-btns"><a class="btn" href="https://exifnd.com/ko/tools/camera-fov-calculator?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=bottom-1">화각 계산기 열기 →</a> <a class="btn ghost" href="https://exifnd.com/ko/guides/sensor-size-and-crop-factor-explained?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=bottom-2">센서 크기와 크롭 팩터 →</a> </p></aside>
+<h2>함께 보면 좋은 글</h2>
+<div class="rel-grid"><a class="rel-card" href="/ko/28mm-f8-landscape-focus-distance/"><strong>28mm 렌즈로 f/8 풍경 촬영할 때 초점은 몇 m에 맞춰야 할까</strong><span>풀프레임 28mm 렌즈를 f/8로 풍경 촬영할 때는 약 3.3m에 초점을 맞추면 약 1.65m부터 무한대까지 선명합…</span></a><a class="rel-card" href="/ko/aperture-shutter-speed-equivalent-exposure/"><strong>조리개를 f/1.8에서 f/4로 조이면 셔터스피드를 얼마로 바꿔야 같은 밝기일까</strong><span>f/1.8에서 f/4로 조이면 약 2.3스톱, 셔터는 약 4.9배 느린 1/200초가 같은 밝기입니다. 조리개를 바…</span></a><a class="rel-card" href="/ko/aps-c-equivalent-focal-length-aperture/"><strong>APS-C 35mm f/1.8 렌즈는 풀프레임으로 몇 mm f/몇에 해당할까</strong><span>APS-C(1.5배) 35mm f/1.8은 풀프레임으로 약 52mm f/2.7과 같은 화각·배경 흐림입니다. 크롭…</span></a><a class="rel-card" href="/ko/crop-body-diffraction-f-number/"><strong>2400만 화소 크롭바디는 f/몇부터 회절로 흐려질까</strong><span>2400만 화소 APS-C는 이론상 약 f/5.8부터 회절이 영향을 주고 f/8.8부터 뚜렷합니다. 풀프레임·450…</span></a><a class="rel-card" href="/ko/depth-of-field/"><strong>피사계 심도란? 선명한 범위를 조절하는 법</strong><span>피사계 심도는 사진에서 선명하게 보이는 범위입니다. 조리개, 피사체 거리, 초점거리로 정해지며, 인물과 풍경 예시로…</span></a><a class="rel-card" href="/ko/extension-tube-magnification/"><strong>접사링 20mm를 50mm 렌즈에 끼우면 배율이 얼마나 늘어날까</strong><span>접사링이 더해 주는 배율은 접사링 길이를 렌즈 초점거리로 나눈 값입니다. 50mm 렌즈에 20mm 접사링이면 약 0…</span></a><a class="rel-card" href="/ko/flash-guide-number/"><strong>플래시 가이드넘버 계산법: 거리와 조리개값 구하기</strong><span>가이드넘버 = 조리개값 × 거리. 플래시 사양표의 GN을 현장에서 쓰는 조리개값과 거리로 바꾸는 계산과 ISO·출력…</span></a><a class="rel-card" href="/ko/hyperfocal-distance-table-by-focal-length/"><strong>과초점거리 표: 초점거리와 조리개별로 어디에 초점을 맞출까</strong><span>초점거리 24·35·50·85mm와 조리개 f/2.8~f/16에서 과초점거리를 한 장의 표로 정리했습니다. 풀프레임…</span></a><a class="rel-card" href="/ko/image-stabilization-safe-shutter/"><strong>손떨림 보정을 켜면 안전 셔터스피드가 몇 단 늘어날까</strong><span>손떨림 보정은 1스톱마다 안전 셔터 시간을 2배로 늘립니다. 풀프레임 50mm는 1/50초가 3스톱이면 약 1/6초…</span></a><a class="rel-card" href="/ko/iso-shutter-speed-conversion/"><strong>ISO를 올리면 셔터스피드를 몇 배 빠르게 쓸 수 있을까</strong><span>ISO를 한 단계(2배) 올리면 같은 밝기에서 셔터를 2배 빠르게 쓸 수 있습니다. ISO 100의 1/30초를 1…</span></a><a class="rel-card" href="/ko/macro-magnification-subject-size-by-sensor/"><strong>매크로 렌즈 1:1 배율이면 가로 몇 mm 피사체까지 가득 찰까</strong><span>매크로 1:1 배율은 풀프레임 기준 가로 36mm, APS-C는 약 23.5mm까지 담깁니다. 센서별 촬영 영역표와…</span></a><a class="rel-card" href="/ko/nd-filter-shutter-conversion/"><strong>ND1000 쓰면 1/125초가 몇 초가 될까: ND 단수별 환산표</strong><span>ND8·ND64·ND1000을 끼우면 셔터스피드가 몇 초로 바뀌는지 1/125초·1/30초·1/8초 기준 환산표와…</span></a><a class="rel-card" href="/ko/print-size-by-megapixel/"><strong>2400만 화소 사진은 몇 cm까지 인쇄할 수 있을까</strong><span>6000x4000(2400만 화소) 사진은 300dpi로 약 50.8x33.9cm, 200dpi로 약 76.2x50…</span></a><a class="rel-card" href="/ko/remove-exif-gps/"><strong>사진 위치정보(GPS) 지우는 법: 올리기 전에 EXIF 삭제</strong><span>사진에는 촬영 위치와 시각이 숨어 있습니다. 중고거래·블로그에 올리기 전에 GPS만 지우는 법과 EXIF 전체를 지…</span></a><a class="rel-card" href="/ko/shutter-count-check/"><strong>셔터카운트 확인하는 법: 사진 파일 하나면 됩니다</strong><span>셔터카운트는 카메라 메뉴보다 사진 원본 파일에서 확인합니다. 중고 카메라 사기 전, 파일 하나로 셔터 횟수를 읽는…</span></a><a class="rel-card" href="/ko/slow-motion-fps-playback-length/"><strong>120fps로 5초 찍으면 24fps 타임라인에서 몇 초짜리 슬로모션이 될까</strong><span>슬로모션 재생 시간은 촬영 시간에 촬영 fps를 타임라인 fps로 나눈 값을 곱해 구합니다. 120fps 5초 촬영…</span></a><a class="rel-card" href="/ko/srgb-vs-adobe-rgb/"><strong>sRGB vs Adobe RGB: 어떤 색 공간을 써야 할까?</strong><span>화면과 웹에 올릴 사진은 sRGB, 인쇄와 와이드 색역 환경에서는 Adobe RGB가 의미 있습니다. 두 색 공간의…</span></a><a class="rel-card" href="/ko/video-shutter-180-rule-nd-filter/"><strong>영상 촬영 셔터스피드 1/50초를 맞추려면 ND 필터는 몇 단이 필요할까</strong><span>영상은 24fps에서 셔터 1/50초가 기본입니다. 맑은 낮 f/2.8이라면 약 6스톱, ND64가 필요합니다. 조…</span></a><a class="rel-card" href="/ko/wide-vs-telephoto/"><strong>광각과 망원의 차이: 화각과 활용 기준</strong><span>광각은 넓은 범위를, 망원은 먼 피사체를 크게 담습니다. 초점거리별 화각 기준과 풍경·인물·스포츠에서의 활용법을 수…</span></a><a class="rel-card rel-main" href="https://exifnd.com/ko/guides/sensor-size-and-crop-factor-explained?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=related"><em>exifnd.com</em><strong>센서 크기와 크롭 팩터</strong></a></div>
+</article>
+</main>
+<footer><div class="wrap"><p>ExifLens(엑시플)는 사진 EXIF 확인과 촬영 계산 도구를 무료로 제공합니다.</p><p><a href="https://exifnd.com/ko?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=panorama-stitching-shots-overlap&amp;utm_content=footer">ExifLens(엑시플) 홈</a> · <a href="/ko/about/">소개</a> · <a href="/ko/contact/">문의</a> · <a href="/ko/privacy/">개인정보 처리방침</a> · <a href="/">전체 글 보기</a></p><p class="vc" id="vc"></p></div></footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement,t=r.getAttribute('data-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}var n=t==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script><script>(function(){try{var e=document.getElementById('vc');if(!e)return;var h=location.hostname,dev=h==='localhost'||h==='127.0.0.1'||/(?:^|; )dev_exclude=1(?:;|$)/.test(document.cookie);fetch('https://exiflens-counter.skysmoga.workers.dev/count'+(dev?'?dev=1':'')).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||typeof d.daily!=='number')return;var t='Today '+d.daily.toLocaleString()+' · Total '+d.total.toLocaleString();if(typeof d.botDaily==='number'){t+=' (Bots today '+d.botDaily.toLocaleString()+' · Total '+d.botTotal.toLocaleString()+')';}e.textContent=t;}).catch(function(){});}catch(x){}})();</script>
+<script>(function(){var D={"alt": {"ko": "이 글은 한국어로도 읽을 수 있습니다.", "en": "This article is also available in English.", "es": "Este artículo también está disponible en español.", "ja": "この記事は日本語でも読めます。"}, "link": {"ko": "한국어로 보기 →", "en": "Read in English →", "es": "Leer en español →", "ja": "日本語で読む →"}, "only": {"ko": "이 글은 {L}로만 제공됩니다.", "en": "This article is only available in {L}.", "es": "Este artículo solo está disponible en {L}.", "ja": "この記事は{L}のみで提供されています。"}, "name": {"ko": {"ko": "한국어", "en": "영어", "es": "스페인어", "ja": "일본어"}, "en": {"ko": "Korean", "en": "English", "es": "Spanish", "ja": "Japanese"}, "es": {"ko": "coreano", "en": "inglés", "es": "español", "ja": "japonés"}, "ja": {"ko": "韓国語", "en": "英語", "es": "スペイン語", "ja": "日本語"}}, "hub": {"ko": "전체 글 보기", "en": "All articles", "es": "Todos los artículos", "ja": "記事一覧"}},P="ko",A={},L=['ko','en','es','ja'],s=null;try{s=localStorage.getItem('lh_lang');}catch(e){}var v=L.indexOf(s)>-1?s:(function(){var n=String((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);return L.indexOf(n)>-1?n:'en';})();if(v===P)return;var m=document.querySelector('main');if(!m)return;var d=document.createElement('div');d.className='lang-banner';d.setAttribute('role','note');var h;if(A[v]){h=D.alt[v]+' <a href="'+A[v]+'" hreflang="'+v+'">'+D.link[v]+'</a>';}else{h=D.only[v].replace('{L}',D.name[v][P])+' <a href="/">'+D.hub[v]+'</a>';}d.innerHTML=h;m.insertBefore(d,m.firstChild);})();</script>
+</body>
+</html>
