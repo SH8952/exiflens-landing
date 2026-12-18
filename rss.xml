@@ -5,8 +5,24 @@
     <link>https://landing.exifnd.com/</link>
     <description>사진 설정·EXIF 궁금증에 바로 답하는 짧은 글 (ko/en/es/ja)</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://landing.exifnd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wide vs telephoto at the same subject size: distance and background</title>
+      <link>https://landing.exifnd.com/en/wide-vs-telephoto-same-subject-size/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/en/wide-vs-telephoto-same-subject-size/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Keep a 1.7 m person filling a full-frame vertical shot: 24 mm means standing 1.2 m away, 200 mm means 9.6 m, and a building behind them grows about 6 times larger. Numbers for six focal lengths.</description>
+      <dc:language>en</dc:language>
+    </item>
+    <item>
+      <title>별 사진 최대 노출 시간: 렌즈별 500 법칙과 NPF 비교표</title>
+      <link>https://landing.exifnd.com/ko/star-photo-max-exposure-500-vs-npf/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/star-photo-max-exposure-500-vs-npf/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <description>풀프레임 24mm f/2.8이면 500 법칙은 20.8초, NPF는 11.6초입니다. 14~50mm 렌즈별 최대 노출시간과 별이 몇 픽셀 움직이는지, 고화소·크롭 바디 차이를 표로 정리했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
     <item>
       <title>Timelapse camera settings: interval, shutter speed and how many frames</title>
       <link>https://landing.exifnd.com/en/timelapse-camera-settings-interval-frames/</link>
