@@ -5,8 +5,24 @@
     <link>https://landing.exifnd.com/</link>
     <description>사진 설정·EXIF 궁금증에 바로 답하는 짧은 글 (ko/en/es/ja)</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://landing.exifnd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Timelapse camera settings: interval, shutter speed and how many frames</title>
+      <link>https://landing.exifnd.com/en/timelapse-camera-settings-interval-frames/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/en/timelapse-camera-settings-interval-frames/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Short answers to the timelapse questions people actually search: what interval to use, how many frames a clip needs, how long to shoot, and how shutter speed fits inside the interval.</description>
+      <dc:language>en</dc:language>
+    </item>
+    <item>
+      <title>フラッシュのガイドナンバー計算：距離・絞り・多灯の合成</title>
+      <link>https://landing.exifnd.com/ja/flash-guide-number-multi-flash/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ja/flash-guide-number-multi-flash/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate>
+      <description>ガイドナンバー（GN）＝絞り値×距離です。GN40のフラッシュを4mで使うとF10。ISOや出力の補正、2灯以上のGN合成（√（GN₁²＋GN₂²））まで、例題で計算します。</description>
+      <dc:language>ja</dc:language>
+    </item>
     <item>
       <title>파노라마 스티칭, 겹침 30%로 180도를 찍으려면 몇 컷이 필요할까</title>
       <link>https://landing.exifnd.com/ko/panorama-stitching-shots-overlap/</link>

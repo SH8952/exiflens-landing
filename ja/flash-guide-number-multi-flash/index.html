@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>フラッシュのガイドナンバー計算｜距離・絞り・多灯の合成まで例題つき</title>
+<meta name="description" content="ガイドナンバー（GN）＝絞り値×距離です。GN40のフラッシュを4mで使うとF10。ISOや出力の補正、2灯以上のGN合成（√（GN₁²＋GN₂²））まで、例題で計算します。">
+<link rel="canonical" href="https://landing.exifnd.com/ja/flash-guide-number-multi-flash/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ExifLens">
+<meta property="og:title" content="フラッシュのガイドナンバー計算｜距離・絞り・多灯の合成まで例題つき">
+<meta property="og:description" content="ガイドナンバー（GN）＝絞り値×距離です。GN40のフラッシュを4mで使うとF10。ISOや出力の補正、2灯以上のGN合成（√（GN₁²＋GN₂²））まで、例題で計算します。">
+<meta property="og:url" content="https://landing.exifnd.com/ja/flash-guide-number-multi-flash/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://landing.exifnd.com/assets/og/ja-flash-guide-number-multi-flash.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://landing.exifnd.com/assets/og/ja-flash-guide-number-multi-flash.jpg">
+<link rel="alternate" type="application/rss+xml" title="ExifLens Landing" href="https://landing.exifnd.com/rss.xml">
+<script>(function(){var r=document.documentElement;try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')r.setAttribute('data-theme',t);}catch(e){}r.className+=' js';})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/assets/icon.png" type="image/png" sizes="512x512"><link rel="apple-touch-icon" href="/assets/apple-icon.png">
+<link rel="stylesheet" href="/assets/style.css?v=991cb1b3">
+<script>(function(){try{var u=new URL(location.href);if(u.searchParams.get('dev')==='lp-sohhnt6c8o'){document.cookie='dev_exclude=1;path=/;max-age=31536000;SameSite=Lax';u.searchParams.delete('dev');history.replaceState(null,'',u.pathname+u.search+u.hash);}}catch(e){}})();window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"],wait_for_update:500});
+gtag('js',new Date());
+if(['localhost','127.0.0.1','[::1]'].indexOf(location.hostname)===-1&&!/(?:^|; )dev_exclude=1(?:;|$)/.test(document.cookie)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-NV0DZ95ZEG';document.head.appendChild(s);gtag('config','G-NV0DZ95ZEG');}else{window['ga-disable-G-NV0DZ95ZEG']=true;}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "フラッシュのガイドナンバー計算：距離・絞り・多灯の合成", "description": "ガイドナンバー（GN）＝絞り値×距離です。GN40のフラッシュを4mで使うとF10。ISOや出力の補正、2灯以上のGN合成（√（GN₁²＋GN₂²））まで、例題で計算します。", "inLanguage": "ja", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Organization", "name": "ExifLens", "url": "https://exifnd.com"}, "publisher": {"@type": "Organization", "name": "ExifLens", "url": "https://exifnd.com"}, "mainEntityOfPage": "https://landing.exifnd.com/ja/flash-guide-number-multi-flash/", "image": "https://landing.exifnd.com/assets/og/ja-flash-guide-number-multi-flash.jpg"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ガイドナンバーが大きいほどよいフラッシュですか？", "acceptedAnswer": {"@type": "Answer", "text": "同じ条件（ISO・ズーム位置・単位）で比べれば、数値が大きいほど遠くまで届き、絞りを絞って使えます。ただしメーカーごとに測定条件が異なるため、数字だけで単純に比較することはできません。"}}, {"@type": "Question", "name": "TTL自動調光でもGN計算は必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "TTLではカメラが出力を決めるため、計算はほとんど必要ありません。マニュアル発光で使うときや、ワイヤレスで複数のフラッシュを使うときに、この計算が役立ちます。"}}, {"@type": "Question", "name": "2灯にしても光量が2倍にならないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "光の量は2倍になっていますが、GNは「光の量の平方根」にあたる指標だからです。光量が2倍（1段）になるとGNは√2倍、4倍（2段）になるとGNは2倍になります。"}}]}]</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-in"><a class="nav-logo" href="https://exifnd.com/ja?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=header">Exif<span>Lens</span></a><ul class="nav-links"><li><a href="https://exifnd.com/ja/tools?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=nav-tools">ツール</a></li><li><a href="https://exifnd.com/ja/guides?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=nav-guides">ガイド</a></li><li><a href="/">記事一覧</a></li><li><a href="https://exifnd.com/ja/blog?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=nav-blog">ブログ</a></li></ul><button class="theme-toggle" id="themeToggle" type="button" aria-label="表示モード切替" title="表示モード切替"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div></nav>
+<main class="wrap page">
+<article>
+<h1>フラッシュのガイドナンバー計算：距離・絞り・多灯の合成</h1>
+<p class="meta">更新: 2026-12-15</p>
+
+<div class="answer"><strong>結論</strong><p><strong>ガイドナンバー（GN）＝絞り値（F値）×距離（m）</strong>です（ISO100の場合）。GN40のフラッシュを4m先の被写体に使うなら、F値は40÷4＝<strong>F10</strong>。2灯以上を同じ被写体に向けるときは、GNを2乗して足し、その平方根を取ります。</p></div>
+<div class="keyfacts n3"><div class="kf"><small>基本式</small><b>GN＝F値×距離</b></div><div class="kf"><small>GN40・4mなら</small><b>F10</b></div><div class="kf"><small>2灯のGN</small><b>√2倍（約1.41倍）</b></div></div><figure class="fig"><svg viewBox="0 0 600 224" role="img" aria-label="GN40のフラッシュを4m先に向けたときの灯数別F値：1灯F10、2灯F14、3灯F17、4灯F20"><text x="6" y="40" class="ft">1灯</text><rect x="90" y="16" width="180" height="34" rx="6" class="fb fa"/><text x="280" y="40" class="ft">F10</text><text x="6" y="92" class="ft">2灯</text><rect x="90" y="68" width="254" height="34" rx="6" class="fb"/><text x="354" y="92" class="ft">F14</text><text x="6" y="144" class="ft">3灯</text><rect x="90" y="120" width="311" height="34" rx="6" class="fb"/><text x="411" y="144" class="ft">F17</text><text x="6" y="196" class="ft">4灯</text><rect x="90" y="172" width="360" height="34" rx="6" class="fb"/><text x="460" y="196" class="ft">F20</text></svg><figcaption>GN40のフラッシュを同じ距離から複数当てたときの、4m先でのF値です。灯数を増やしても絞りの変化は緩やかです。</figcaption></figure>
+<aside class="cta cta-top"><p class="cta-title">計算が面倒なときはツールに入力</p><p>GN・ISO・距離を入れると、必要な絞り値と届く距離を計算する無料ツールです。</p><p class="cta-btns"><a class="btn" href="https://exifnd.com/ja/tools/flash-guide-number-calculator?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=top-1">ガイドナンバー計算ツールを開く →</a> <a class="btn ghost" href="https://exifnd.com/ja/guides/flash-guide-number-calculator-guide?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=top-2">使い方ガイドを読む →</a> </p></aside>
+
+<h2>まずは基本の式（ISO100）</h2>
+<p>スペック表のGNは、多くの場合ISO100・最大出力・特定のズーム位置で測った値で、単位はメートルです。次の3つの式はどれも同じ関係を並べ替えたものです。</p>
+<ul>
+<li><code>GN ＝ F値 × 距離(m)</code></li>
+<li><code>F値 ＝ GN ÷ 距離</code></li>
+<li><code>距離 ＝ GN ÷ F値</code></li>
+</ul>
+<p>GN40のフラッシュなら、距離ごとの絞りは次のとおりです。</p>
+<div class="tablewrap"><table><thead><tr><th>被写体までの距離</th><th>必要なF値</th><th>近い絞り目盛り</th></tr></thead><tbody>
+<tr><td>2m</td><td>F20</td><td>F16〜F22</td></tr>
+<tr><td>3m</td><td>F13.3</td><td>F13</td></tr>
+<tr><td>4m</td><td>F10</td><td>F9〜F11</td></tr>
+<tr><td>5m</td><td>F8</td><td>F8</td></tr>
+<tr><td>6m</td><td>F6.7</td><td>F6.3〜F7.1</td></tr>
+<tr><td>8m</td><td>F5</td><td>F5〜F5.6</td></tr>
+</tbody></table></div>
+<p>近い距離でF値が大きくなりすぎるときは、フラッシュの出力を下げると絞りを開けられます。距離を離すより、出力を下げるほうが手軽です。</p>
+
+<h2>ISOを上げたときのGN</h2>
+<p>ISOを4倍にすると、感度が2段分上がるぶんGNは2倍になります。式にすると <code>GN(ISO) ＝ GN(ISO100) × √(ISO ÷ 100)</code> です。</p>
+<div class="tablewrap"><table><thead><tr><th>ISO</th><th>倍率</th><th>GN40のフラッシュの実効GN</th></tr></thead><tbody>
+<tr><td>100</td><td>×1</td><td>40</td></tr>
+<tr><td>200</td><td>×1.41</td><td>56.6</td></tr>
+<tr><td>400</td><td>×2</td><td>80</td></tr>
+<tr><td>800</td><td>×2.83</td><td>113</td></tr>
+</tbody></table></div>
+
+<h2>多灯のとき：GNは足し算ではなく二乗和</h2>
+<p>同じ被写体に同じ距離から2灯を当てると、光の量はちょうど2倍、つまり1段明るくなります。GNが2倍になるのではなく、<strong>√2倍（約1.41倍）</strong>になる点に注意してください。式は次のとおりです。</p>
+<p><code>合成GN ＝ √( GN₁² ＋ GN₂² ＋ … )</code></p>
+<p>GN40のフラッシュを同じ距離から複数当てた場合、4m先でのF値は次のようになります。</p>
+<div class="tablewrap"><table><thead><tr><th>灯数</th><th>合成GN</th><th>4mでのF値</th></tr></thead><tbody>
+<tr><td>1灯</td><td>40</td><td>F10</td></tr>
+<tr><td>2灯</td><td>約56.6</td><td>F14</td></tr>
+<tr><td>3灯</td><td>約69.3</td><td>F17</td></tr>
+<tr><td>4灯</td><td>80</td><td>F20</td></tr>
+</tbody></table></div>
+<p>4灯でようやくGN80、つまり1灯のちょうど2倍です。灯数を増やしても絞りはそれほど大きく変わらないことが、この表からわかります。</p>
+
+<h3>例題：GNの違うフラッシュ2灯</h3>
+<p>GN40とGN28のフラッシュを、どちらも被写体から3mの位置に置いたとします。合成GNは √(40² ＋ 28²) ＝ √(1600 ＋ 784) ＝ 約48.8、F値は 48.8 ÷ 3 ＝ <strong>約F16</strong>です。</p>
+
+<h3>例題：距離が違う2灯</h3>
+<p>メインのGN40を4m、サブのGN28を2mに置いた場合は、灯ごとに「GN÷距離」を出してから二乗和を取ります。</p>
+<p><code>F ＝ √( (GN₁÷d₁)² ＋ (GN₂÷d₂)² )</code> ＝ √( 10² ＋ 14² ) ＝ √296 ＝ <strong>約F17</strong></p>
+<p>近くに置いたサブのほうが効いているのがわかります。サブを主役にしたくないときは、出力を落とすか距離を離して調整します。</p>
+
+<h2>自分のフラッシュのGNを測るには</h2>
+<p>スペック表の値が信用できないとき、入射光式の露出計があれば自分で測れます。</p>
+<ol>
+<li>被写体の位置に露出計を置き、フラッシュまでの距離を決めます（例：4m）。</li>
+<li>ISOを100に設定し、フラッシュを最大出力で発光させて測光します。</li>
+<li>表示されたF値と距離を掛けると、そのフラッシュの実効GNになります。F11と出たなら 11×4＝44です。</li>
+</ol>
+<p>ズーム位置やディフューザーの有無でも値が変わるので、実際に使う状態で測るのがコツです。</p>
+
+<h2>シャッター速度は別のルール</h2>
+<p>GNで決まるのは「被写体に当たる光の量」、つまり絞りです。背景の明るさはシャッター速度で変わります。ただし、シャッター速度がカメラの同調速度を超えると画面の一部が黒く欠けます。同調速度は機種ごとに決まっているので、取扱説明書の仕様欄で確認してください。一般的には1/125〜1/250秒前後の機種が多く、まずその範囲の値に設定して試し撮りをするのが安全です。</p>
+
+<h2>計算がずれる主な原因</h2>
+<ul>
+<li><strong>ズーム位置：</strong>ズームヘッド付きのフラッシュは、ズームを望遠側にするほど光が集まってGNが大きくなります。</li>
+<li><strong>バウンスやディフューザー：</strong>天井バウンスやソフトボックスを使うと光が減るので、実際は計算より絞りを開ける必要があります。バウンスの距離は直線距離ではなく、光が通る経路全体（フラッシュ→天井→被写体）で数えます。</li>
+<li><strong>単位：</strong>GNがフィート基準の製品もあります。その場合は距離もフィートで計算します。</li>
+</ul>
+
+<h2>よくある質問</h2>
+<details><summary>ガイドナンバーが大きいほどよいフラッシュですか？</summary><div><p>同じ条件（ISO・ズーム位置・単位）で比べれば、数値が大きいほど遠くまで届き、絞りを絞って使えます。ただしメーカーごとに測定条件が異なるため、数字だけで単純に比較することはできません。</p></div></details>
+<details><summary>TTL自動調光でもGN計算は必要ですか？</summary><div><p>TTLではカメラが出力を決めるため、計算はほとんど必要ありません。マニュアル発光で使うときや、ワイヤレスで複数のフラッシュを使うときに、この計算が役立ちます。</p></div></details>
+<details><summary>2灯にしても光量が2倍にならないのはなぜですか？</summary><div><p>光の量は2倍になっていますが、GNは「光の量の平方根」にあたる指標だからです。光量が2倍（1段）になるとGNは√2倍、4倍（2段）になるとGNは2倍になります。</p></div></details>
+
+<aside class="cta cta-bottom"><p class="cta-title">計算が面倒なときはツールに入力</p><p>GN・ISO・距離を入れると、必要な絞り値と届く距離を計算する無料ツールです。</p><p class="cta-btns"><a class="btn" href="https://exifnd.com/ja/tools/flash-guide-number-calculator?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=bottom-1">ガイドナンバー計算ツールを開く →</a> <a class="btn ghost" href="https://exifnd.com/ja/guides/flash-guide-number-calculator-guide?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=bottom-2">使い方ガイドを読む →</a> </p></aside>
+<h2>あわせて読みたい</h2>
+<div class="rel-grid"><a class="rel-card" href="/ja/wide-vs-telephoto/"><strong>広角と望遠の違い：画角と使い分けの目安</strong><span>広角は広い範囲が写り、望遠は遠くを大きく写せます。焦点距離ごとの画角の目安と、風景・人物・スポーツでの使い分けを数値つきでまとめ…</span></a><a class="rel-card rel-main" href="https://exifnd.com/ja/guides/flash-sync-speed-explained?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=related"><em>exifnd.com</em><strong>フラッシュの同調速度とは</strong></a></div>
+</article>
+</main>
+<footer><div class="wrap"><p>ExifLens は写真のEXIF確認と撮影計算ツールを無料で提供しています。</p><p><a href="https://exifnd.com/ja?utm_source=landing&amp;utm_medium=referral&amp;utm_campaign=flash-guide-number-multi-flash&amp;utm_content=footer">exifnd.com ホーム</a> · <a href="https://exifnd.com/ja/privacy">プライバシーポリシー</a> · <a href="/">記事一覧</a></p><p class="vc" id="vc"></p></div></footer>
+<script>(function(){var b=document.getElementById('themeToggle');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement,t=r.getAttribute('data-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}var n=t==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});})();</script><script>(function(){try{var e=document.getElementById('vc');if(!e)return;var h=location.hostname,dev=h==='localhost'||h==='127.0.0.1'||/(?:^|; )dev_exclude=1(?:;|$)/.test(document.cookie);fetch('https://exiflens-counter.skysmoga.workers.dev/count'+(dev?'?dev=1':'')).then(function(r){return r.ok?r.json():null;}).then(function(d){if(!d||typeof d.daily!=='number')return;var t='Today '+d.daily.toLocaleString()+' · Total '+d.total.toLocaleString();if(typeof d.botDaily==='number'){t+=' (Bots today '+d.botDaily.toLocaleString()+' · Total '+d.botTotal.toLocaleString()+')';}e.textContent=t;}).catch(function(){});}catch(x){}})();</script>
+<script>(function(){var D={"alt": {"ko": "이 글은 한국어로도 읽을 수 있습니다.", "en": "This article is also available in English.", "es": "Este artículo también está disponible en español.", "ja": "この記事は日本語でも読めます。"}, "link": {"ko": "한국어로 보기 →", "en": "Read in English →", "es": "Leer en español →", "ja": "日本語で読む →"}, "only": {"ko": "이 글은 {L}로만 제공됩니다.", "en": "This article is only available in {L}.", "es": "Este artículo solo está disponible en {L}.", "ja": "この記事は{L}のみで提供されています。"}, "name": {"ko": {"ko": "한국어", "en": "영어", "es": "스페인어", "ja": "일본어"}, "en": {"ko": "Korean", "en": "English", "es": "Spanish", "ja": "Japanese"}, "es": {"ko": "coreano", "en": "inglés", "es": "español", "ja": "japonés"}, "ja": {"ko": "韓国語", "en": "英語", "es": "スペイン語", "ja": "日本語"}}, "hub": {"ko": "전체 글 보기", "en": "All articles", "es": "Todos los artículos", "ja": "記事一覧"}},P="ja",A={},L=['ko','en','es','ja'],s=null;try{s=localStorage.getItem('lh_lang');}catch(e){}var v=L.indexOf(s)>-1?s:(function(){var n=String((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase().slice(0,2);return L.indexOf(n)>-1?n:'en';})();if(v===P)return;var m=document.querySelector('main');if(!m)return;var d=document.createElement('div');d.className='lang-banner';d.setAttribute('role','note');var h;if(A[v]){h=D.alt[v]+' <a href="'+A[v]+'" hreflang="'+v+'">'+D.link[v]+'</a>';}else{h=D.only[v].replace('{L}',D.name[v][P])+' <a href="/">'+D.hub[v]+'</a>';}d.innerHTML=h;m.insertBefore(d,m.firstChild);})();</script>
+</body>
+</html>
