@@ -188,12 +188,17 @@ footer:not(.site-footer) p{word-break:keep-all;text-wrap:balance}
 .hc-img{aspect-ratio:4/3}
 .hc-body{padding:8px 8px 10px;gap:4px}
 .hc-badge{font-size:10px;padding:1px 7px}
-.hc-title{font-size:12px;line-height:1.35;word-break:keep-all}
+.hc-title{font-size:12px;line-height:1.35;overflow-wrap:anywhere}
+html[lang=ko] .hc-title{word-break:keep-all}
+html[lang=ja] .footer-brand p,html[lang=ja] .newsletter h2,html[lang=ja] .newsletter p{word-break:normal;overflow-wrap:anywhere}
+.hero-cards>*,.review-grid>*{min-width:0}
 .hc-text,.hc-cta{display:none}
 .reviews-section{padding:2.5rem .9rem}
 .review-grid{grid-template-columns:1fr 1fr;gap:.7rem}
 .review-card{padding:.9rem .8rem;border-radius:12px}
-.review-card h4{font-size:.86rem;line-height:1.4;margin-bottom:.25rem;word-break:keep-all}
+.review-card h4{font-size:.86rem;line-height:1.4;margin-bottom:.25rem;overflow-wrap:anywhere}
+html[lang=ko] .review-card h4{word-break:keep-all}
+.review-card p{overflow-wrap:anywhere}
 .review-card .lens-type{font-size:.66rem;margin-bottom:.5rem}
 .review-card p{font-size:.74rem;line-height:1.55;margin-bottom:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .review-verdict{display:none}
