@@ -104,6 +104,13 @@ h1,h2,h3,h4,.hc-title,.lens-name{word-break:keep-all;overflow-wrap:break-word}
 
 .hub-note{max-width:1100px;margin:0 auto 14px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--box);font-size:14px;color:var(--muted)}
 .hub-note a{color:var(--accent-strong);font-weight:600;margin-left:6px}
+.cat-chips{display:none;gap:.6rem;flex-wrap:wrap;margin:0 0 1.2rem}.js .cat-chips{display:flex}
+.cat-chip{padding:.4rem 1rem;border:1px solid var(--line);border-radius:50px;font:inherit;font-size:.85rem;font-weight:600;color:var(--fg);background:var(--surface);cursor:pointer;transition:all .2s}
+.cat-chip:hover{border-color:var(--accent)}.cat-chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.more-wrap{display:flex;justify-content:center;margin-top:1.2rem}
+.more-btn{padding:.7rem 1.6rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-weight:600;color:var(--accent-strong);background:var(--surface);cursor:pointer}.more-btn:hover{border-color:var(--accent)}
+.js .lens-table:not(.flt) tr.dup{display:none}
+.js .lens-table:not(.flt):not(.open) tr.late{display:none}
 .hero-tag-item.on{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
 .lang-banner{margin:0 0 18px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--box);font-size:14px;line-height:1.5}
 .lang-banner a{font-weight:600;color:var(--accent-strong);margin-left:6px}
