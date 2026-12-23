@@ -177,3 +177,25 @@ footer:not(.site-footer) p{word-break:keep-all;text-wrap:balance}
 .rel-card span{font-size:.82rem;line-height:1.55;color:var(--muted);word-break:keep-all}
 .rel-card em{font-style:normal;font-size:.72rem;font-weight:700;color:var(--accent-strong)}
 @media (prefers-reduced-motion:reduce){.rel-card{transition:none}.rel-card:hover{transform:none}}
+
+/* 모바일(허브): 배경 사진 전체 보이기, 무료 도구 카드 3열, 최신 글 2열 */
+@media (max-width:600px){
+.hb-track{align-items:center}
+.hb-track img{height:auto;aspect-ratio:3/2;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 16%,#000 84%,transparent 100%)}
+.hero-bg::after{background:linear-gradient(180deg,rgba(14,12,9,.5) 0%,rgba(14,12,9,.62) 55%,rgba(26,22,15,.9) 100%)}
+.hero-cards,.hero-cards.n3{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:1.6rem}
+.hero-card{border-radius:10px}
+.hc-img{aspect-ratio:4/3}
+.hc-body{padding:8px 8px 10px;gap:4px}
+.hc-badge{font-size:10px;padding:1px 7px}
+.hc-title{font-size:12px;line-height:1.35;word-break:keep-all}
+.hc-text,.hc-cta{display:none}
+.reviews-section{padding:2.5rem .9rem}
+.review-grid{grid-template-columns:1fr 1fr;gap:.7rem}
+.review-card{padding:.9rem .8rem;border-radius:12px}
+.review-card h4{font-size:.86rem;line-height:1.4;margin-bottom:.25rem;word-break:keep-all}
+.review-card .lens-type{font-size:.66rem;margin-bottom:.5rem}
+.review-card p{font-size:.74rem;line-height:1.55;margin-bottom:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.review-verdict{display:none}
+.reviews-inner .section-header h2{font-size:1.5rem}
+}
