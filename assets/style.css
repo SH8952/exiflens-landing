@@ -190,6 +190,8 @@ footer:not(.site-footer) p{word-break:keep-all;text-wrap:balance}
 .hc-badge{font-size:10px;padding:1px 7px}
 .hc-title{font-size:12px;line-height:1.35;overflow-wrap:anywhere}
 html[lang=ko] .hc-title{word-break:keep-all}
+.hero-lead{text-wrap:balance}
+html[lang=ko] .hero-lead{word-break:keep-all}
 html[lang=ja] .footer-brand p,html[lang=ja] .newsletter h2,html[lang=ja] .newsletter p{word-break:normal;overflow-wrap:anywhere}
 .hero-cards>*,.review-grid>*{min-width:0}
 .hc-text,.hc-cta{display:none}
