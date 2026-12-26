@@ -5,8 +5,24 @@
     <link>https://landing.exifnd.com/</link>
     <description>사진 설정·EXIF 궁금증에 바로 답하는 짧은 글 (ko/en/es/ja)</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0900</lastBuildDate>
     <atom:link href="https://landing.exifnd.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>4K 영상 100Mbps로 찍으면 64GB 카드에 몇 분 들어갈까</title>
+      <link>https://landing.exifnd.com/ko/video-recording-time-by-bitrate-card/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/video-recording-time-by-bitrate-card/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <description>100Mbps 영상은 1초에 12.5MB가 쌓여 64GB 카드에 약 85분이 들어갑니다. 비트레이트별·카드 용량별 녹화 시간표와 행사 길이로 카드 용량을 거꾸로 고르는 법을 정리했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
+    <item>
+      <title>두 줄 단체 사진, 조리개 몇이면 앞뒤 줄 모두 선명할까</title>
+      <link>https://landing.exifnd.com/ko/group-photo-two-rows-aperture-depth/</link>
+      <guid isPermaLink="true">https://landing.exifnd.com/ko/group-photo-two-rows-aperture-depth/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <description>풀프레임 35mm로 앞줄까지 4m일 때 f/2.8은 약 3.1~5.5m, f/4는 약 2.9~6.5m가 선명합니다. 0.8m 뒤 뒷줄까지 들어오는 조리개를 렌즈·거리별 표로 정리했습니다.</description>
+      <dc:language>ko</dc:language>
+    </item>
     <item>
       <title>Wide vs telephoto at the same subject size: distance and background</title>
       <link>https://landing.exifnd.com/en/wide-vs-telephoto-same-subject-size/</link>
